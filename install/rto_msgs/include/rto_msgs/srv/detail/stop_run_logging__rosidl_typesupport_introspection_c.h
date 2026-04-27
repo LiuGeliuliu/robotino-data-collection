@@ -1,1 +1,0 @@
-/home/ld01/robotino_ws/build/rto_msgs/rosidl_typesupport_introspection_c/rto_msgs/srv/detail/stop_run_logging__rosidl_typesupport_introspection_c.h

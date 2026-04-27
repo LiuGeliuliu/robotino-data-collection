@@ -1,1 +1,0 @@
-/home/ld01/robotino_ws/build/rto_msgs/rosidl_generator_c/rto_msgs/msg/detail/encoder_readings__type_support.h

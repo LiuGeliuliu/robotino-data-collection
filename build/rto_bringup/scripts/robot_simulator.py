@@ -1,1 +1,0 @@
-/home/ld01/robotino_ws/src/rto_bringup/scripts/robot_simulator.py

@@ -1,1 +1,0 @@
-/home/ld01/robotino_ws/build/robotino_description/ament_cmake_core/robotino_descriptionConfig-version.cmake

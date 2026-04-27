@@ -1,1 +1,0 @@
-/home/ld01/robotino_ws/build/rto_msgs/rosidl_generator_c/rto_msgs/srv/stop_run_logging.h
