@@ -1,0 +1,9 @@
+source;share/robotino_data_logger/hook/pythonpath.ps1
+source;share/robotino_data_logger/hook/pythonpath.dsv
+source;share/robotino_data_logger/hook/pythonpath.sh
+source;share/robotino_data_logger/hook/ament_prefix_path.ps1
+source;share/robotino_data_logger/hook/ament_prefix_path.dsv
+source;share/robotino_data_logger/hook/ament_prefix_path.sh
+source;../../build/robotino_data_logger/share/robotino_data_logger/hook/pythonpath_develop.ps1
+source;../../build/robotino_data_logger/share/robotino_data_logger/hook/pythonpath_develop.dsv
+source;../../build/robotino_data_logger/share/robotino_data_logger/hook/pythonpath_develop.sh

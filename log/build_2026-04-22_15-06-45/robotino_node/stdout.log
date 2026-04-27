@@ -1,0 +1,47 @@
+-- Package name: robotino_node
+Package version: 0.0.0
+-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)
+-- Found tf2: 0.13.14 (/opt/ros/foxy/share/tf2/cmake)
+-- Found tf2_ros: 0.13.14 (/opt/ros/foxy/share/tf2_ros/cmake)
+-- Found nav_msgs: 2.0.5 (/opt/ros/foxy/share/nav_msgs/cmake)
+-- Found rto_msgs: 0.0.0 (/home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake)
+-- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/ld01/robotino_ws/src/robotino_node/include/robotino_node>
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/ld01/robotino_ws/build/robotino_node
+[ 10%] [32m[1mLinking CXX executable robotino_node[0m
+[100%] Built target robotino_node
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/ld01/robotino_ws/install/robotino_node/lib/robotino_node/robotino_node
+-- Symlinking: /home/ld01/robotino_ws/install/robotino_node/share/ament_index/resource_index/package_run_dependencies/robotino_node
+-- Symlinking: /home/ld01/robotino_ws/install/robotino_node/share/ament_index/resource_index/parent_prefix_path/robotino_node
+-- Symlinking: /home/ld01/robotino_ws/install/robotino_node/share/robotino_node/environment/ament_prefix_path.sh
+-- Symlinking: /home/ld01/robotino_ws/install/robotino_node/share/robotino_node/environment/ament_prefix_path.dsv
+-- Symlinking: /home/ld01/robotino_ws/install/robotino_node/share/robotino_node/environment/path.sh
+-- Symlinking: /home/ld01/robotino_ws/install/robotino_node/share/robotino_node/environment/path.dsv
+-- Symlinking: /home/ld01/robotino_ws/install/robotino_node/share/robotino_node/local_setup.bash
+-- Symlinking: /home/ld01/robotino_ws/install/robotino_node/share/robotino_node/local_setup.sh
+-- Symlinking: /home/ld01/robotino_ws/install/robotino_node/share/robotino_node/local_setup.zsh
+-- Symlinking: /home/ld01/robotino_ws/install/robotino_node/share/robotino_node/local_setup.dsv
+-- Symlinking: /home/ld01/robotino_ws/install/robotino_node/share/robotino_node/package.dsv
+-- Symlinking: /home/ld01/robotino_ws/install/robotino_node/share/ament_index/resource_index/packages/robotino_node
+-- Symlinking: /home/ld01/robotino_ws/install/robotino_node/share/robotino_node/cmake/robotino_nodeConfig.cmake
+-- Symlinking: /home/ld01/robotino_ws/install/robotino_node/share/robotino_node/cmake/robotino_nodeConfig-version.cmake
+-- Symlinking: /home/ld01/robotino_ws/install/robotino_node/share/robotino_node/package.xml

@@ -1,0 +1,9 @@
+[0.000000] (-) TimerEvent: {}
+[0.000270] (-) JobUnselected: {'identifier': 'imu_ros2_device'}
+[0.000419] (-) JobUnselected: {'identifier': 'robotino_data_logger'}
+[0.000467] (-) JobUnselected: {'identifier': 'robotino_description'}
+[0.000503] (-) JobUnselected: {'identifier': 'robotino_experiment_manager'}
+[0.000538] (-) JobUnselected: {'identifier': 'robotino_node'}
+[0.000572] (-) JobUnselected: {'identifier': 'rto_bringup'}
+[0.000692] (-) JobUnselected: {'identifier': 'rto_msgs'}
+[0.000734] (-) EventReactorShutdown: {}

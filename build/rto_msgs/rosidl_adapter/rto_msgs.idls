@@ -1,0 +1,6 @@
+/home/ld01/robotino_ws/build/rto_msgs/rosidl_adapter/rto_msgs:msg/MotorReadings.idl
+/home/ld01/robotino_ws/build/rto_msgs/rosidl_adapter/rto_msgs:msg/EncoderReadings.idl
+/home/ld01/robotino_ws/build/rto_msgs/rosidl_adapter/rto_msgs:msg/MotorFeedback.idl
+/home/ld01/robotino_ws/build/rto_msgs/rosidl_adapter/rto_msgs:srv/ResetOdometry.idl
+/home/ld01/robotino_ws/build/rto_msgs/rosidl_adapter/rto_msgs:srv/StartRunLogging.idl
+/home/ld01/robotino_ws/build/rto_msgs/rosidl_adapter/rto_msgs:srv/StopRunLogging.idl

@@ -1,0 +1,79 @@
+[0.107s] Invoking command in '/home/ld01/robotino_ws/build/robotino_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ld01/robotino_ws/install/robotino_experiment_manager:/home/ld01/robotino_ws/install/robotino_data_logger:/home/ld01/robotino_ws/install/rto_bringup:/home/ld01/robotino_ws/install/imu_ros2_device:/home/ld01/ros2_ws/install/yahboomcar_description:/home/ld01/ros2_ws/install/pkg_topic:/home/ld01/ros2_ws/install/pkg_tf:/home/ld01/ros2_ws/install/pkg_service:/home/ld01/ros2_ws/install/pkg_param:/home/ld01/ros2_ws/install/pkg_action:/home/ld01/ros2_ws/install/pkg_helloworld_py:/home/ld01/ros2_ws/install/learning_time:/home/ld01/ros2_ws/install/learning_dds:/home/ld01/ros2_ws/install/learn_launch:/home/ld01/ros_imu_ws/install/imu_ros2_device:/home/ld01/yahboomcar_ws/install/pkg_topic:/home/ld01/yahboomcar_ws/install/pkg_tf:/home/ld01/yahboomcar_ws/install/pkg_service:/home/ld01/yahboomcar_ws/install/pkg_param:/home/ld01/yahboomcar_ws/install/pkg_action:/home/ld01/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake /home/ld01/robotino_ws/src/robotino_description -DCMAKE_INSTALL_PREFIX=/home/ld01/robotino_ws/install/robotino_description
+[1.073s] -- The C compiler identification is GNU 9.4.0
+[1.073s] -- The CXX compiler identification is GNU 9.4.0
+[1.074s] -- Check for working C compiler: /usr/bin/cc
+[1.074s] -- Check for working C compiler: /usr/bin/cc -- works
+[1.074s] -- Detecting C compiler ABI info
+[1.318s] -- Detecting C compiler ABI info - done
+[1.345s] -- Detecting C compile features
+[1.346s] -- Detecting C compile features - done
+[1.354s] -- Check for working CXX compiler: /usr/bin/c++
+[1.933s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.939s] -- Detecting CXX compiler ABI info
+[2.241s] -- Detecting CXX compiler ABI info - done
+[2.283s] -- Detecting CXX compile features
+[2.297s] -- Detecting CXX compile features - done
+[2.324s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[2.431s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[2.431s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.182s] -- Found xacro: 2.0.7 (/opt/ros/foxy/share/xacro/cmake)
+[3.186s] -- xacro: determining deps for: urdf/robotino3.urdf.xacro ...
+[3.353s] -- xacro: determining deps for: urdf/robotino4.urdf.xacro ...
+[3.711s] -- xacro: determining deps for: urdf/robotino3_with_tower.urdf.xacro ...
+[3.921s] -- xacro: determining deps for: urdf/robotino4_with_tower.urdf.xacro ...
+[4.174s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[4.432s] -- Added test 'copyright' to check source files copyright and LICENSE
+[4.438s] -- Added test 'flake8' to check Python code syntax and style conventions
+[4.439s] -- Added test 'lint_cmake' to check CMake code style
+[4.440s] -- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+[4.445s] -- Added test 'xmllint' to check XML markup files
+[4.450s] -- Configuring done
+[4.459s] -- Generating done
+[4.464s] -- Build files have been written to: /home/ld01/robotino_ws/build/robotino_description
+[4.484s] Invoked command in '/home/ld01/robotino_ws/build/robotino_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ld01/robotino_ws/install/robotino_experiment_manager:/home/ld01/robotino_ws/install/robotino_data_logger:/home/ld01/robotino_ws/install/rto_bringup:/home/ld01/robotino_ws/install/imu_ros2_device:/home/ld01/ros2_ws/install/yahboomcar_description:/home/ld01/ros2_ws/install/pkg_topic:/home/ld01/ros2_ws/install/pkg_tf:/home/ld01/ros2_ws/install/pkg_service:/home/ld01/ros2_ws/install/pkg_param:/home/ld01/ros2_ws/install/pkg_action:/home/ld01/ros2_ws/install/pkg_helloworld_py:/home/ld01/ros2_ws/install/learning_time:/home/ld01/ros2_ws/install/learning_dds:/home/ld01/ros2_ws/install/learn_launch:/home/ld01/ros_imu_ws/install/imu_ros2_device:/home/ld01/yahboomcar_ws/install/pkg_topic:/home/ld01/yahboomcar_ws/install/pkg_tf:/home/ld01/yahboomcar_ws/install/pkg_service:/home/ld01/yahboomcar_ws/install/pkg_param:/home/ld01/yahboomcar_ws/install/pkg_action:/home/ld01/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake /home/ld01/robotino_ws/src/robotino_description -DCMAKE_INSTALL_PREFIX=/home/ld01/robotino_ws/install/robotino_description
+[4.498s] Invoking command in '/home/ld01/robotino_ws/build/robotino_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ld01/robotino_ws/install/robotino_experiment_manager:/home/ld01/robotino_ws/install/robotino_data_logger:/home/ld01/robotino_ws/install/rto_bringup:/home/ld01/robotino_ws/install/imu_ros2_device:/home/ld01/ros2_ws/install/yahboomcar_description:/home/ld01/ros2_ws/install/pkg_topic:/home/ld01/ros2_ws/install/pkg_tf:/home/ld01/ros2_ws/install/pkg_service:/home/ld01/ros2_ws/install/pkg_param:/home/ld01/ros2_ws/install/pkg_action:/home/ld01/ros2_ws/install/pkg_helloworld_py:/home/ld01/ros2_ws/install/learning_time:/home/ld01/ros2_ws/install/learning_dds:/home/ld01/ros2_ws/install/learn_launch:/home/ld01/ros_imu_ws/install/imu_ros2_device:/home/ld01/yahboomcar_ws/install/pkg_topic:/home/ld01/yahboomcar_ws/install/pkg_tf:/home/ld01/yahboomcar_ws/install/pkg_service:/home/ld01/yahboomcar_ws/install/pkg_param:/home/ld01/yahboomcar_ws/install/pkg_action:/home/ld01/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake --build /home/ld01/robotino_ws/build/robotino_description -- -j4 -l4
+[4.672s] [35m[1mScanning dependencies of target robotino_description__xacro_auto_generate[0m
+[4.724s] [ 25%] [34m[1mxacro: generating urdf/robotino3.urdf from urdf/robotino3.urdf.xacro[0m
+[4.733s] [ 50%] [34m[1mxacro: generating urdf/robotino4.urdf from urdf/robotino4.urdf.xacro[0m
+[4.758s] [ 75%] [34m[1mxacro: generating urdf/robotino3_with_tower.urdf from urdf/robotino3_with_tower.urdf.xacro[0m
+[4.810s] [100%] [34m[1mxacro: generating urdf/robotino4_with_tower.urdf from urdf/robotino4_with_tower.urdf.xacro[0m
+[5.219s] [100%] Built target robotino_description__xacro_auto_generate
+[5.295s] Invoked command in '/home/ld01/robotino_ws/build/robotino_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ld01/robotino_ws/install/robotino_experiment_manager:/home/ld01/robotino_ws/install/robotino_data_logger:/home/ld01/robotino_ws/install/rto_bringup:/home/ld01/robotino_ws/install/imu_ros2_device:/home/ld01/ros2_ws/install/yahboomcar_description:/home/ld01/ros2_ws/install/pkg_topic:/home/ld01/ros2_ws/install/pkg_tf:/home/ld01/ros2_ws/install/pkg_service:/home/ld01/ros2_ws/install/pkg_param:/home/ld01/ros2_ws/install/pkg_action:/home/ld01/ros2_ws/install/pkg_helloworld_py:/home/ld01/ros2_ws/install/learning_time:/home/ld01/ros2_ws/install/learning_dds:/home/ld01/ros2_ws/install/learn_launch:/home/ld01/ros_imu_ws/install/imu_ros2_device:/home/ld01/yahboomcar_ws/install/pkg_topic:/home/ld01/yahboomcar_ws/install/pkg_tf:/home/ld01/yahboomcar_ws/install/pkg_service:/home/ld01/yahboomcar_ws/install/pkg_param:/home/ld01/yahboomcar_ws/install/pkg_action:/home/ld01/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake --build /home/ld01/robotino_ws/build/robotino_description -- -j4 -l4
+[5.333s] Invoking command in '/home/ld01/robotino_ws/build/robotino_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ld01/robotino_ws/install/robotino_experiment_manager:/home/ld01/robotino_ws/install/robotino_data_logger:/home/ld01/robotino_ws/install/rto_bringup:/home/ld01/robotino_ws/install/imu_ros2_device:/home/ld01/ros2_ws/install/yahboomcar_description:/home/ld01/ros2_ws/install/pkg_topic:/home/ld01/ros2_ws/install/pkg_tf:/home/ld01/ros2_ws/install/pkg_service:/home/ld01/ros2_ws/install/pkg_param:/home/ld01/ros2_ws/install/pkg_action:/home/ld01/ros2_ws/install/pkg_helloworld_py:/home/ld01/ros2_ws/install/learning_time:/home/ld01/ros2_ws/install/learning_dds:/home/ld01/ros2_ws/install/learn_launch:/home/ld01/ros_imu_ws/install/imu_ros2_device:/home/ld01/yahboomcar_ws/install/pkg_topic:/home/ld01/yahboomcar_ws/install/pkg_tf:/home/ld01/yahboomcar_ws/install/pkg_service:/home/ld01/yahboomcar_ws/install/pkg_param:/home/ld01/yahboomcar_ws/install/pkg_action:/home/ld01/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake --install /home/ld01/robotino_ws/build/robotino_description
+[5.375s] -- Install configuration: ""
+[5.381s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/urdf/robotino3.urdf
+[5.381s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/urdf/robotino4.urdf
+[5.381s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/urdf/robotino3_with_tower.urdf
+[5.381s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/urdf/robotino4_with_tower.urdf
+[5.381s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/launch
+[5.381s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/launch/display_urdf.launch.py
+[5.382s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/meshes
+[5.382s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/meshes/modules
+[5.382s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/meshes/modules/tower_with_segments.dae
+[5.396s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/meshes/modules/realsense_mounting_bracket.dae
+[5.399s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/meshes/robotino3
+[5.400s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/meshes/robotino3/omniwheel_rotacaster_r3_1258_85.dae
+[5.406s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/meshes/robotino3/robotino3_base.dae
+[5.578s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/meshes/sensors
+[5.582s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/meshes/sensors/hokuyo.dae
+[5.587s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/meshes/robotino4
+[5.587s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/meshes/robotino4/robotino4_base.dae
+[5.831s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/meshes/robotino4/omniwheel_rotacaster_r2_1258_85.dae
+[5.836s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/rviz
+[5.836s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/rviz/urdf.rviz
+[5.843s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/ament_index/resource_index/package_run_dependencies/robotino_description
+[5.845s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/ament_index/resource_index/parent_prefix_path/robotino_description
+[5.846s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/environment/ament_prefix_path.sh
+[5.846s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/environment/ament_prefix_path.dsv
+[5.848s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/environment/path.sh
+[5.851s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/environment/path.dsv
+[5.851s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/local_setup.bash
+[5.852s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/local_setup.sh
+[5.852s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/local_setup.zsh
+[5.853s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/local_setup.dsv
+[5.860s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/package.dsv
+[5.862s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/ament_index/resource_index/packages/robotino_description
+[5.862s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/cmake/robotino_descriptionConfig.cmake
+[5.863s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/cmake/robotino_descriptionConfig-version.cmake
+[5.864s] -- Installing: /home/ld01/robotino_ws/install/robotino_description/share/robotino_description/package.xml
+[5.872s] Invoked command in '/home/ld01/robotino_ws/build/robotino_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ld01/robotino_ws/install/robotino_experiment_manager:/home/ld01/robotino_ws/install/robotino_data_logger:/home/ld01/robotino_ws/install/rto_bringup:/home/ld01/robotino_ws/install/imu_ros2_device:/home/ld01/ros2_ws/install/yahboomcar_description:/home/ld01/ros2_ws/install/pkg_topic:/home/ld01/ros2_ws/install/pkg_tf:/home/ld01/ros2_ws/install/pkg_service:/home/ld01/ros2_ws/install/pkg_param:/home/ld01/ros2_ws/install/pkg_action:/home/ld01/ros2_ws/install/pkg_helloworld_py:/home/ld01/ros2_ws/install/learning_time:/home/ld01/ros2_ws/install/learning_dds:/home/ld01/ros2_ws/install/learn_launch:/home/ld01/ros_imu_ws/install/imu_ros2_device:/home/ld01/yahboomcar_ws/install/pkg_topic:/home/ld01/yahboomcar_ws/install/pkg_tf:/home/ld01/yahboomcar_ws/install/pkg_service:/home/ld01/yahboomcar_ws/install/pkg_param:/home/ld01/yahboomcar_ws/install/pkg_action:/home/ld01/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake --install /home/ld01/robotino_ws/build/robotino_description

@@ -1,0 +1,9 @@
+string run_id
+int32 run_index
+string surface_type
+int32 trajectory_id
+string trajectory_name
+string trajectory_label
+float32 target_acceleration_mps2
+int32 repeat_index
+bool record_bag

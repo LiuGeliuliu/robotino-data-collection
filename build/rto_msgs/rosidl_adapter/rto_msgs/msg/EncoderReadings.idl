@@ -1,0 +1,27 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from rto_msgs/msg/EncoderReadings.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module rto_msgs {
+  module msg {
+    typedef int32 int32__3[3];
+    typedef float float__3[3];
+    struct EncoderReadings {
+      builtin_interfaces::msg::Time stamp;
+
+      @verbatim (language="comment", text=
+        " 编码器速度原始值，单位 ticks/s")
+      int32__3 velocities_ticks_per_s;
+
+      @verbatim (language="comment", text=
+        " 编码器累计位置，单位 ticks")
+      int32__3 positions_ticks;
+
+      @verbatim (language="comment", text=
+        "由编码器位置差分换算得到的电机转速 N")
+      float__3 encoder_rpm;
+    };
+  };
+};

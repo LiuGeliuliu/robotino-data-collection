@@ -1,0 +1,5 @@
+[console_scripts]
+experiment_manager_node = robotino_experiment_manager.experiment_manager_node:main
+mock_logging_service_node = robotino_experiment_manager.mock_logging_service_node:main
+trajectory_executor_node = robotino_experiment_manager.trajectory_executor_node:main
+

@@ -1,0 +1,1 @@
+/home/ld01/robotino_ws/build/rto_msgs/rosidl_cmake/srv/StopRunLogging_Response.msg

@@ -1,0 +1,11 @@
+{
+  "package_name": "rto_msgs",
+  "non_idl_tuples": [
+    "/home/ld01/robotino_ws/src/rto_msgs:msg/MotorReadings.msg",
+    "/home/ld01/robotino_ws/src/rto_msgs:msg/EncoderReadings.msg",
+    "/home/ld01/robotino_ws/src/rto_msgs:msg/MotorFeedback.msg",
+    "/home/ld01/robotino_ws/src/rto_msgs:srv/ResetOdometry.srv",
+    "/home/ld01/robotino_ws/src/rto_msgs:srv/StartRunLogging.srv",
+    "/home/ld01/robotino_ws/src/rto_msgs:srv/StopRunLogging.srv"
+  ]
+}

@@ -1,0 +1,3 @@
+[console_scripts]
+data_logger_node = robotino_data_logger.data_logger_node:main
+

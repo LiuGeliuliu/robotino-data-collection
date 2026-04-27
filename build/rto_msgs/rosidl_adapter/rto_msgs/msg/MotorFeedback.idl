@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from rto_msgs/msg/MotorFeedback.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module rto_msgs {
+  module msg {
+    typedef float float__3[3];
+    struct MotorFeedback {
+      builtin_interfaces::msg::Time stamp;
+
+      @verbatim (language="comment", text=
+        "ω")
+      float__3 actual_rpm;
+
+      @verbatim (language="comment", text=
+        "I")
+      float__3 current_a;
+    };
+  };
+};

@@ -1,0 +1,16 @@
+robotino_data_logger:
+  ros__parameters:
+    experiment_id: robotino_surface_trajectory_v1
+
+    imu_topic: /imu/data
+    encoder_topic: /rto_core/encoder_readings
+    motor_feedback_topic: /rto_core/motor_feedback
+
+    output_root: /home/ld01/robotino_data
+
+    time_base_topic: imu
+    time_alignment_method: latest_not_after
+    time_alignment_tolerance_ms: 120
+
+    pre_roll_s: 2.0
+    post_roll_s: 1.0

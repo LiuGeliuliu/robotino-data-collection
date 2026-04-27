@@ -1,0 +1,1 @@
+/home/ld01/robotino_ws/build/robotino_description/ament_cmake_environment_hooks/local_setup.bash

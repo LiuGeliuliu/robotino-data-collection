@@ -1,0 +1,53 @@
+running egg_info
+creating ../../build/robotino_experiment_manager/robotino_experiment_manager.egg-info
+writing ../../build/robotino_experiment_manager/robotino_experiment_manager.egg-info/PKG-INFO
+writing dependency_links to ../../build/robotino_experiment_manager/robotino_experiment_manager.egg-info/dependency_links.txt
+writing entry points to ../../build/robotino_experiment_manager/robotino_experiment_manager.egg-info/entry_points.txt
+writing requirements to ../../build/robotino_experiment_manager/robotino_experiment_manager.egg-info/requires.txt
+writing top-level names to ../../build/robotino_experiment_manager/robotino_experiment_manager.egg-info/top_level.txt
+writing manifest file '../../build/robotino_experiment_manager/robotino_experiment_manager.egg-info/SOURCES.txt'
+reading manifest file '../../build/robotino_experiment_manager/robotino_experiment_manager.egg-info/SOURCES.txt'
+writing manifest file '../../build/robotino_experiment_manager/robotino_experiment_manager.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ld01/robotino_ws/build/robotino_experiment_manager/build
+creating /home/ld01/robotino_ws/build/robotino_experiment_manager/build/lib
+creating /home/ld01/robotino_ws/build/robotino_experiment_manager/build/lib/robotino_experiment_manager
+copying robotino_experiment_manager/experiment_manager_node.py -> /home/ld01/robotino_ws/build/robotino_experiment_manager/build/lib/robotino_experiment_manager
+copying robotino_experiment_manager/trajectory_executor_node.py -> /home/ld01/robotino_ws/build/robotino_experiment_manager/build/lib/robotino_experiment_manager
+copying robotino_experiment_manager/state_machine.py -> /home/ld01/robotino_ws/build/robotino_experiment_manager/build/lib/robotino_experiment_manager
+copying robotino_experiment_manager/__init__.py -> /home/ld01/robotino_ws/build/robotino_experiment_manager/build/lib/robotino_experiment_manager
+copying robotino_experiment_manager/run_naming.py -> /home/ld01/robotino_ws/build/robotino_experiment_manager/build/lib/robotino_experiment_manager
+copying robotino_experiment_manager/mock_logging_service_node.py -> /home/ld01/robotino_ws/build/robotino_experiment_manager/build/lib/robotino_experiment_manager
+running install
+running install_lib
+creating /home/ld01/robotino_ws/install/robotino_experiment_manager/lib/python3.8/site-packages/robotino_experiment_manager
+copying /home/ld01/robotino_ws/build/robotino_experiment_manager/build/lib/robotino_experiment_manager/experiment_manager_node.py -> /home/ld01/robotino_ws/install/robotino_experiment_manager/lib/python3.8/site-packages/robotino_experiment_manager
+copying /home/ld01/robotino_ws/build/robotino_experiment_manager/build/lib/robotino_experiment_manager/trajectory_executor_node.py -> /home/ld01/robotino_ws/install/robotino_experiment_manager/lib/python3.8/site-packages/robotino_experiment_manager
+copying /home/ld01/robotino_ws/build/robotino_experiment_manager/build/lib/robotino_experiment_manager/state_machine.py -> /home/ld01/robotino_ws/install/robotino_experiment_manager/lib/python3.8/site-packages/robotino_experiment_manager
+copying /home/ld01/robotino_ws/build/robotino_experiment_manager/build/lib/robotino_experiment_manager/__init__.py -> /home/ld01/robotino_ws/install/robotino_experiment_manager/lib/python3.8/site-packages/robotino_experiment_manager
+copying /home/ld01/robotino_ws/build/robotino_experiment_manager/build/lib/robotino_experiment_manager/run_naming.py -> /home/ld01/robotino_ws/install/robotino_experiment_manager/lib/python3.8/site-packages/robotino_experiment_manager
+copying /home/ld01/robotino_ws/build/robotino_experiment_manager/build/lib/robotino_experiment_manager/mock_logging_service_node.py -> /home/ld01/robotino_ws/install/robotino_experiment_manager/lib/python3.8/site-packages/robotino_experiment_manager
+byte-compiling /home/ld01/robotino_ws/install/robotino_experiment_manager/lib/python3.8/site-packages/robotino_experiment_manager/experiment_manager_node.py to experiment_manager_node.cpython-38.pyc
+byte-compiling /home/ld01/robotino_ws/install/robotino_experiment_manager/lib/python3.8/site-packages/robotino_experiment_manager/trajectory_executor_node.py to trajectory_executor_node.cpython-38.pyc
+byte-compiling /home/ld01/robotino_ws/install/robotino_experiment_manager/lib/python3.8/site-packages/robotino_experiment_manager/state_machine.py to state_machine.cpython-38.pyc
+byte-compiling /home/ld01/robotino_ws/install/robotino_experiment_manager/lib/python3.8/site-packages/robotino_experiment_manager/__init__.py to __init__.cpython-38.pyc
+byte-compiling /home/ld01/robotino_ws/install/robotino_experiment_manager/lib/python3.8/site-packages/robotino_experiment_manager/run_naming.py to run_naming.cpython-38.pyc
+byte-compiling /home/ld01/robotino_ws/install/robotino_experiment_manager/lib/python3.8/site-packages/robotino_experiment_manager/mock_logging_service_node.py to mock_logging_service_node.cpython-38.pyc
+running install_data
+creating /home/ld01/robotino_ws/install/robotino_experiment_manager/share/ament_index
+creating /home/ld01/robotino_ws/install/robotino_experiment_manager/share/ament_index/resource_index
+creating /home/ld01/robotino_ws/install/robotino_experiment_manager/share/ament_index/resource_index/packages
+copying resource/robotino_experiment_manager -> /home/ld01/robotino_ws/install/robotino_experiment_manager/share/ament_index/resource_index/packages
+copying package.xml -> /home/ld01/robotino_ws/install/robotino_experiment_manager/share/robotino_experiment_manager
+creating /home/ld01/robotino_ws/install/robotino_experiment_manager/share/robotino_experiment_manager/launch
+copying launch/robotino_experiment_manager.launch.py -> /home/ld01/robotino_ws/install/robotino_experiment_manager/share/robotino_experiment_manager/launch
+creating /home/ld01/robotino_ws/install/robotino_experiment_manager/share/robotino_experiment_manager/config
+copying config/trajectory_presets.yaml -> /home/ld01/robotino_ws/install/robotino_experiment_manager/share/robotino_experiment_manager/config
+running install_egg_info
+Copying ../../build/robotino_experiment_manager/robotino_experiment_manager.egg-info to /home/ld01/robotino_ws/install/robotino_experiment_manager/lib/python3.8/site-packages/robotino_experiment_manager-0.0.0-py3.8.egg-info
+running install_scripts
+Installing experiment_manager_node script to /home/ld01/robotino_ws/install/robotino_experiment_manager/lib/robotino_experiment_manager
+Installing mock_logging_service_node script to /home/ld01/robotino_ws/install/robotino_experiment_manager/lib/robotino_experiment_manager
+Installing trajectory_executor_node script to /home/ld01/robotino_ws/install/robotino_experiment_manager/lib/robotino_experiment_manager
+writing list of installed files to '/home/ld01/robotino_ws/build/robotino_experiment_manager/install.log'

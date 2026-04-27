@@ -1,0 +1,7 @@
+# Hashes of file build rules.
+26a3723dd12bf29fd5640c7b9ac39487 CMakeFiles/robotino_description__xacro_auto_generate
+559c89f0f08f0f8de5abbaf2dccbd50b CMakeFiles/robotino_description_uninstall
+0c0dd7962f9b1be7289566c03340e0b7 urdf/robotino3.urdf
+ae32fe34ec907245ac85ff33ee0be3c2 urdf/robotino3_with_tower.urdf
+937844827fe5ea00855428aa4522014f urdf/robotino4.urdf
+b79803a189776b29b26a2ea2084a6162 urdf/robotino4_with_tower.urdf

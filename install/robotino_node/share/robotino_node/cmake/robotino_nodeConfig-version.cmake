@@ -1,0 +1,1 @@
+/home/ld01/robotino_ws/build/robotino_node/ament_cmake_core/robotino_nodeConfig-version.cmake

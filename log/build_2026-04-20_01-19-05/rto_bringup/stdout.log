@@ -1,0 +1,43 @@
+running egg_info
+creating ../../build/rto_bringup/rto_bringup.egg-info
+writing ../../build/rto_bringup/rto_bringup.egg-info/PKG-INFO
+writing dependency_links to ../../build/rto_bringup/rto_bringup.egg-info/dependency_links.txt
+writing requirements to ../../build/rto_bringup/rto_bringup.egg-info/requires.txt
+writing top-level names to ../../build/rto_bringup/rto_bringup.egg-info/top_level.txt
+writing manifest file '../../build/rto_bringup/rto_bringup.egg-info/SOURCES.txt'
+reading manifest file '../../build/rto_bringup/rto_bringup.egg-info/SOURCES.txt'
+writing manifest file '../../build/rto_bringup/rto_bringup.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ld01/robotino_ws/build/rto_bringup/build
+creating /home/ld01/robotino_ws/build/rto_bringup/build/lib
+creating /home/ld01/robotino_ws/build/rto_bringup/build/lib/rto_bringup
+copying rto_bringup/__init__.py -> /home/ld01/robotino_ws/build/rto_bringup/build/lib/rto_bringup
+running build_scripts
+creating /home/ld01/robotino_ws/build/rto_bringup/build/scripts-3.8
+copying and adjusting scripts/robot_simulator.py -> /home/ld01/robotino_ws/build/rto_bringup/build/scripts-3.8
+changing mode of /home/ld01/robotino_ws/build/rto_bringup/build/scripts-3.8/robot_simulator.py from 664 to 775
+running install
+running install_lib
+creating /home/ld01/robotino_ws/install/rto_bringup/lib/python3.8/site-packages/rto_bringup
+copying /home/ld01/robotino_ws/build/rto_bringup/build/lib/rto_bringup/__init__.py -> /home/ld01/robotino_ws/install/rto_bringup/lib/python3.8/site-packages/rto_bringup
+byte-compiling /home/ld01/robotino_ws/install/rto_bringup/lib/python3.8/site-packages/rto_bringup/__init__.py to __init__.cpython-38.pyc
+running install_data
+creating /home/ld01/robotino_ws/install/rto_bringup/share/ament_index
+creating /home/ld01/robotino_ws/install/rto_bringup/share/ament_index/resource_index
+creating /home/ld01/robotino_ws/install/rto_bringup/share/ament_index/resource_index/packages
+copying resource/rto_bringup -> /home/ld01/robotino_ws/install/rto_bringup/share/ament_index/resource_index/packages
+copying package.xml -> /home/ld01/robotino_ws/install/rto_bringup/share/rto_bringup
+creating /home/ld01/robotino_ws/install/rto_bringup/share/rto_bringup/launch
+copying launch/simulation.launch.py -> /home/ld01/robotino_ws/install/rto_bringup/share/rto_bringup/launch
+copying launch/rto_rviz_launch.py -> /home/ld01/robotino_ws/install/rto_bringup/share/rto_bringup/launch
+copying launch/rto_bringup_launch.py -> /home/ld01/robotino_ws/install/rto_bringup/share/rto_bringup/launch
+creating /home/ld01/robotino_ws/install/rto_bringup/share/rto_bringup/rviz
+copying rviz/rto_config.rviz -> /home/ld01/robotino_ws/install/rto_bringup/share/rto_bringup/rviz
+running install_egg_info
+Copying ../../build/rto_bringup/rto_bringup.egg-info to /home/ld01/robotino_ws/install/rto_bringup/lib/python3.8/site-packages/rto_bringup-0.0.0-py3.8.egg-info
+running install_scripts
+creating /home/ld01/robotino_ws/install/rto_bringup/lib/rto_bringup
+copying /home/ld01/robotino_ws/build/rto_bringup/build/scripts-3.8/robot_simulator.py -> /home/ld01/robotino_ws/install/rto_bringup/lib/rto_bringup
+changing mode of /home/ld01/robotino_ws/install/rto_bringup/lib/rto_bringup/robot_simulator.py to 775
+writing list of installed files to '/home/ld01/robotino_ws/build/rto_bringup/install.log'

@@ -1,0 +1,45 @@
+[1.742s] Invoking command in '/home/ld01/robotino_ws/src/rto_bringup': CMAKE_PREFIX_PATH=/home/ld01/robotino_ws/install/robotino_description:/home/ld01/robotino_ws/install/rto_trajectory:/home/ld01/robotino_ws/install/robotino_node:/home/ld01/robotino_ws/install/rto_msgs:/home/ld01/robotino_ws/install/robotino_control:/home/ld01/ydlidar_ws/install/ydlidar_ros2_driver:/home/ld01/ydlidar_ws/install/slam_gmapping:/home/ld01/ydlidar_ws/install/openslam_gmapping:/home/ld01/ros2_ws/install/pkg_metapackage:/home/ld01/ros2_ws/install/pkg_interfaces:/home/ld01/ros2_ws/install/pkg_helloworld_cpp:/home/ld01/ros2_ws/install/myrobot:/home/ld01/yahboomcar_ws/install/pkg_metapackage:/home/ld01/yahboomcar_ws/install/pkg_interfaces PYTHONPATH=/home/ld01/robotino_ws/build/rto_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ld01/robotino_ws/install/rto_bringup/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rto_bringup build --build-base /home/ld01/robotino_ws/build/rto_bringup/build install --record /home/ld01/robotino_ws/build/rto_bringup/install.log --install-scripts $base/lib/rto_bringup --single-version-externally-managed install_data
+[2.330s] running egg_info
+[2.331s] creating ../../build/rto_bringup/rto_bringup.egg-info
+[2.331s] writing ../../build/rto_bringup/rto_bringup.egg-info/PKG-INFO
+[2.378s] writing dependency_links to ../../build/rto_bringup/rto_bringup.egg-info/dependency_links.txt
+[2.378s] writing requirements to ../../build/rto_bringup/rto_bringup.egg-info/requires.txt
+[2.378s] writing top-level names to ../../build/rto_bringup/rto_bringup.egg-info/top_level.txt
+[2.378s] writing manifest file '../../build/rto_bringup/rto_bringup.egg-info/SOURCES.txt'
+[2.485s] reading manifest file '../../build/rto_bringup/rto_bringup.egg-info/SOURCES.txt'
+[2.486s] writing manifest file '../../build/rto_bringup/rto_bringup.egg-info/SOURCES.txt'
+[2.486s] running build
+[2.486s] running build_py
+[2.486s] creating /home/ld01/robotino_ws/build/rto_bringup/build
+[2.486s] creating /home/ld01/robotino_ws/build/rto_bringup/build/lib
+[2.486s] creating /home/ld01/robotino_ws/build/rto_bringup/build/lib/rto_bringup
+[2.487s] copying rto_bringup/__init__.py -> /home/ld01/robotino_ws/build/rto_bringup/build/lib/rto_bringup
+[2.487s] running build_scripts
+[2.487s] creating /home/ld01/robotino_ws/build/rto_bringup/build/scripts-3.8
+[2.487s] copying and adjusting scripts/robot_simulator.py -> /home/ld01/robotino_ws/build/rto_bringup/build/scripts-3.8
+[2.487s] changing mode of /home/ld01/robotino_ws/build/rto_bringup/build/scripts-3.8/robot_simulator.py from 664 to 775
+[2.487s] running install
+[2.488s] running install_lib
+[2.488s] creating /home/ld01/robotino_ws/install/rto_bringup/lib/python3.8/site-packages/rto_bringup
+[2.488s] copying /home/ld01/robotino_ws/build/rto_bringup/build/lib/rto_bringup/__init__.py -> /home/ld01/robotino_ws/install/rto_bringup/lib/python3.8/site-packages/rto_bringup
+[2.488s] byte-compiling /home/ld01/robotino_ws/install/rto_bringup/lib/python3.8/site-packages/rto_bringup/__init__.py to __init__.cpython-38.pyc
+[2.488s] running install_data
+[2.508s] creating /home/ld01/robotino_ws/install/rto_bringup/share/ament_index
+[2.509s] creating /home/ld01/robotino_ws/install/rto_bringup/share/ament_index/resource_index
+[2.509s] creating /home/ld01/robotino_ws/install/rto_bringup/share/ament_index/resource_index/packages
+[2.509s] copying resource/rto_bringup -> /home/ld01/robotino_ws/install/rto_bringup/share/ament_index/resource_index/packages
+[2.509s] copying package.xml -> /home/ld01/robotino_ws/install/rto_bringup/share/rto_bringup
+[2.520s] creating /home/ld01/robotino_ws/install/rto_bringup/share/rto_bringup/launch
+[2.520s] copying launch/simulation.launch.py -> /home/ld01/robotino_ws/install/rto_bringup/share/rto_bringup/launch
+[2.520s] copying launch/rto_rviz_launch.py -> /home/ld01/robotino_ws/install/rto_bringup/share/rto_bringup/launch
+[2.520s] copying launch/rto_bringup_launch.py -> /home/ld01/robotino_ws/install/rto_bringup/share/rto_bringup/launch
+[2.520s] creating /home/ld01/robotino_ws/install/rto_bringup/share/rto_bringup/rviz
+[2.521s] copying rviz/rto_config.rviz -> /home/ld01/robotino_ws/install/rto_bringup/share/rto_bringup/rviz
+[2.522s] running install_egg_info
+[2.536s] Copying ../../build/rto_bringup/rto_bringup.egg-info to /home/ld01/robotino_ws/install/rto_bringup/lib/python3.8/site-packages/rto_bringup-0.0.0-py3.8.egg-info
+[2.537s] running install_scripts
+[2.601s] creating /home/ld01/robotino_ws/install/rto_bringup/lib/rto_bringup
+[2.601s] copying /home/ld01/robotino_ws/build/rto_bringup/build/scripts-3.8/robot_simulator.py -> /home/ld01/robotino_ws/install/rto_bringup/lib/rto_bringup
+[2.602s] changing mode of /home/ld01/robotino_ws/install/rto_bringup/lib/rto_bringup/robot_simulator.py to 775
+[2.608s] writing list of installed files to '/home/ld01/robotino_ws/build/rto_bringup/install.log'
+[2.708s] Invoked command in '/home/ld01/robotino_ws/src/rto_bringup' returned '0': CMAKE_PREFIX_PATH=/home/ld01/robotino_ws/install/robotino_description:/home/ld01/robotino_ws/install/rto_trajectory:/home/ld01/robotino_ws/install/robotino_node:/home/ld01/robotino_ws/install/rto_msgs:/home/ld01/robotino_ws/install/robotino_control:/home/ld01/ydlidar_ws/install/ydlidar_ros2_driver:/home/ld01/ydlidar_ws/install/slam_gmapping:/home/ld01/ydlidar_ws/install/openslam_gmapping:/home/ld01/ros2_ws/install/pkg_metapackage:/home/ld01/ros2_ws/install/pkg_interfaces:/home/ld01/ros2_ws/install/pkg_helloworld_cpp:/home/ld01/ros2_ws/install/myrobot:/home/ld01/yahboomcar_ws/install/pkg_metapackage:/home/ld01/yahboomcar_ws/install/pkg_interfaces PYTHONPATH=/home/ld01/robotino_ws/build/rto_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ld01/robotino_ws/install/rto_bringup/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rto_bringup build --build-base /home/ld01/robotino_ws/build/rto_bringup/build install --record /home/ld01/robotino_ws/build/rto_bringup/install.log --install-scripts $base/lib/rto_bringup --single-version-externally-managed install_data

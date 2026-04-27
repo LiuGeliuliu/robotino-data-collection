@@ -1,0 +1,24 @@
+# surfaces:
+#   - surface_id: "desktop"
+#     surface_name: "desktop"
+
+#   - surface_id: "red"
+#     surface_name: "red"
+
+#   - surface_id: "green"
+#     surface_name: "green"
+
+#   - surface_id: "gray"
+#     surface_name: "gray"
+
+# accelerations:
+#   - -1.0
+#   - 0.0
+#   - 1.0
+
+# execution:
+#   pre_roll_s: 0.5
+#   post_roll_s: 0.5
+#   timeout_sec: 120.0
+#   save_bag: true
+#   output_root: /home/ld01/robotino_data

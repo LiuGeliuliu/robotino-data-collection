@@ -1,0 +1,1 @@
+/home/ld01/robotino_ws/build/rto_msgs/rosidl_typesupport_fastrtps_c/rto_msgs/srv/detail/reset_odometry__rosidl_typesupport_fastrtps_c.h

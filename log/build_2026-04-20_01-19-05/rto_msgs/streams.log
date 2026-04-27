@@ -1,0 +1,379 @@
+[0.098s] Invoking command in '/home/ld01/robotino_ws/build/rto_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ld01/robotino_ws/install/robotino_experiment_manager:/home/ld01/robotino_ws/install/robotino_data_logger:/home/ld01/robotino_ws/install/rto_bringup:/home/ld01/robotino_ws/install/imu_ros2_device:/home/ld01/ros2_ws/install/yahboomcar_description:/home/ld01/ros2_ws/install/pkg_topic:/home/ld01/ros2_ws/install/pkg_tf:/home/ld01/ros2_ws/install/pkg_service:/home/ld01/ros2_ws/install/pkg_param:/home/ld01/ros2_ws/install/pkg_action:/home/ld01/ros2_ws/install/pkg_helloworld_py:/home/ld01/ros2_ws/install/learning_time:/home/ld01/ros2_ws/install/learning_dds:/home/ld01/ros2_ws/install/learn_launch:/home/ld01/ros_imu_ws/install/imu_ros2_device:/home/ld01/yahboomcar_ws/install/pkg_topic:/home/ld01/yahboomcar_ws/install/pkg_tf:/home/ld01/yahboomcar_ws/install/pkg_service:/home/ld01/yahboomcar_ws/install/pkg_param:/home/ld01/yahboomcar_ws/install/pkg_action:/home/ld01/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake /home/ld01/robotino_ws/src/rto_msgs -DCMAKE_INSTALL_PREFIX=/home/ld01/robotino_ws/install/rto_msgs
+[1.084s] -- The C compiler identification is GNU 9.4.0
+[1.085s] -- The CXX compiler identification is GNU 9.4.0
+[1.085s] -- Check for working C compiler: /usr/bin/cc
+[1.085s] -- Check for working C compiler: /usr/bin/cc -- works
+[1.085s] -- Detecting C compiler ABI info
+[1.187s] -- Detecting C compiler ABI info - done
+[1.225s] -- Detecting C compile features
+[1.235s] -- Detecting C compile features - done
+[1.235s] -- Check for working CXX compiler: /usr/bin/c++
+[1.654s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.665s] -- Detecting CXX compiler ABI info
+[2.018s] -- Detecting CXX compiler ABI info - done
+[2.095s] -- Detecting CXX compile features
+[2.097s] -- Detecting CXX compile features - done
+[2.107s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[2.196s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[2.197s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.870s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[2.914s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.942s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[3.533s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[3.602s] -- Found FastRTPS: /opt/ros/foxy/include  
+[3.936s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.025s] -- Found builtin_interfaces: 1.0.0 (/opt/ros/foxy/share/builtin_interfaces/cmake)
+[4.066s] -- Found std_msgs: 2.0.5 (/opt/ros/foxy/share/std_msgs/cmake)
+[4.129s] -- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)
+[4.403s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[4.676s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[5.134s] -- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)
+[5.455s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.497s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.564s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") 
+[5.569s] -- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)
+[5.636s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") 
+[5.636s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[5.636s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8
+[5.636s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.8.so
+[5.697s] -- Found PythonExtra: .so  
+[5.875s] -- Added test 'copyright' to check source files copyright and LICENSE
+[5.882s] -- Added test 'lint_cmake' to check CMake code style
+[5.886s] -- Added test 'xmllint' to check XML markup files
+[5.911s] -- Configuring done
+[6.066s] -- Generating done
+[6.126s] -- Build files have been written to: /home/ld01/robotino_ws/build/rto_msgs
+[6.640s] Invoked command in '/home/ld01/robotino_ws/build/rto_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ld01/robotino_ws/install/robotino_experiment_manager:/home/ld01/robotino_ws/install/robotino_data_logger:/home/ld01/robotino_ws/install/rto_bringup:/home/ld01/robotino_ws/install/imu_ros2_device:/home/ld01/ros2_ws/install/yahboomcar_description:/home/ld01/ros2_ws/install/pkg_topic:/home/ld01/ros2_ws/install/pkg_tf:/home/ld01/ros2_ws/install/pkg_service:/home/ld01/ros2_ws/install/pkg_param:/home/ld01/ros2_ws/install/pkg_action:/home/ld01/ros2_ws/install/pkg_helloworld_py:/home/ld01/ros2_ws/install/learning_time:/home/ld01/ros2_ws/install/learning_dds:/home/ld01/ros2_ws/install/learn_launch:/home/ld01/ros_imu_ws/install/imu_ros2_device:/home/ld01/yahboomcar_ws/install/pkg_topic:/home/ld01/yahboomcar_ws/install/pkg_tf:/home/ld01/yahboomcar_ws/install/pkg_service:/home/ld01/yahboomcar_ws/install/pkg_param:/home/ld01/yahboomcar_ws/install/pkg_action:/home/ld01/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake /home/ld01/robotino_ws/src/rto_msgs -DCMAKE_INSTALL_PREFIX=/home/ld01/robotino_ws/install/rto_msgs
+[6.646s] Invoking command in '/home/ld01/robotino_ws/build/rto_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ld01/robotino_ws/install/robotino_experiment_manager:/home/ld01/robotino_ws/install/robotino_data_logger:/home/ld01/robotino_ws/install/rto_bringup:/home/ld01/robotino_ws/install/imu_ros2_device:/home/ld01/ros2_ws/install/yahboomcar_description:/home/ld01/ros2_ws/install/pkg_topic:/home/ld01/ros2_ws/install/pkg_tf:/home/ld01/ros2_ws/install/pkg_service:/home/ld01/ros2_ws/install/pkg_param:/home/ld01/ros2_ws/install/pkg_action:/home/ld01/ros2_ws/install/pkg_helloworld_py:/home/ld01/ros2_ws/install/learning_time:/home/ld01/ros2_ws/install/learning_dds:/home/ld01/ros2_ws/install/learn_launch:/home/ld01/ros_imu_ws/install/imu_ros2_device:/home/ld01/yahboomcar_ws/install/pkg_topic:/home/ld01/yahboomcar_ws/install/pkg_tf:/home/ld01/yahboomcar_ws/install/pkg_service:/home/ld01/yahboomcar_ws/install/pkg_param:/home/ld01/yahboomcar_ws/install/pkg_action:/home/ld01/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake --build /home/ld01/robotino_ws/build/rto_msgs -- -j4 -l4
+[6.754s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[6.805s] [35m[1mScanning dependencies of target rto_msgs__cpp[0m
+[6.872s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[8.784s] [  2%] Built target rto_msgs__cpp
+[8.828s] [  4%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[8.841s] [  5%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[8.851s] [35m[1mScanning dependencies of target rto_msgs__rosidl_generator_c[0m
+[8.856s] [  7%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[8.889s] [  8%] [32mBuilding C object CMakeFiles/rto_msgs__rosidl_generator_c.dir/rosidl_generator_c/rto_msgs/msg/detail/motor_readings__functions.c.o[0m
+[8.965s] [  9%] [32mBuilding C object CMakeFiles/rto_msgs__rosidl_generator_c.dir/rosidl_generator_c/rto_msgs/msg/detail/encoder_readings__functions.c.o[0m
+[9.070s] [ 11%] [32mBuilding C object CMakeFiles/rto_msgs__rosidl_generator_c.dir/rosidl_generator_c/rto_msgs/msg/detail/motor_feedback__functions.c.o[0m
+[9.323s] [ 12%] [32mBuilding C object CMakeFiles/rto_msgs__rosidl_generator_c.dir/rosidl_generator_c/rto_msgs/srv/detail/reset_odometry__functions.c.o[0m
+[9.898s] [ 14%] [32mBuilding C object CMakeFiles/rto_msgs__rosidl_generator_c.dir/rosidl_generator_c/rto_msgs/srv/detail/start_run_logging__functions.c.o[0m
+[10.036s] [35m[1mScanning dependencies of target rto_msgs__rosidl_typesupport_cpp[0m
+[10.112s] [ 15%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rto_msgs/msg/motor_readings__type_support.cpp.o[0m
+[10.208s] [ 16%] [32mBuilding C object CMakeFiles/rto_msgs__rosidl_generator_c.dir/rosidl_generator_c/rto_msgs/srv/detail/stop_run_logging__functions.c.o[0m
+[10.572s] [ 18%] [32m[1mLinking C shared library librto_msgs__rosidl_generator_c.so[0m
+[10.748s] [35m[1mScanning dependencies of target rto_msgs__rosidl_typesupport_introspection_cpp[0m
+[10.789s] [ 18%] Built target rto_msgs__rosidl_generator_c
+[10.831s] [ 19%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[10.832s] [ 21%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rto_msgs/msg/detail/motor_readings__type_support.cpp.o[0m
+[11.101s] [ 22%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rto_msgs/msg/encoder_readings__type_support.cpp.o[0m
+[11.260s] [35m[1mScanning dependencies of target rto_msgs__rosidl_typesupport_fastrtps_cpp[0m
+[11.416s] [ 23%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rto_msgs/msg/detail/dds_fastrtps/motor_readings__type_support.cpp.o[0m
+[11.934s] [ 25%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rto_msgs/msg/detail/encoder_readings__type_support.cpp.o[0m
+[11.992s] [ 26%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rto_msgs/msg/motor_feedback__type_support.cpp.o[0m
+[12.349s] [35m[1mScanning dependencies of target rto_msgs__rosidl_typesupport_c[0m
+[12.461s] [ 28%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/rto_msgs/msg/motor_readings__type_support.cpp.o[0m
+[12.717s] [ 29%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rto_msgs/msg/detail/dds_fastrtps/encoder_readings__type_support.cpp.o[0m
+[12.718s] [ 30%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/rto_msgs/msg/encoder_readings__type_support.cpp.o[0m
+[12.780s] [ 32%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rto_msgs/msg/detail/motor_feedback__type_support.cpp.o[0m
+[12.839s] [ 33%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/rto_msgs/msg/motor_feedback__type_support.cpp.o[0m
+[12.897s] [ 35%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rto_msgs/srv/reset_odometry__type_support.cpp.o[0m
+[12.975s] [ 36%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/rto_msgs/srv/reset_odometry__type_support.cpp.o[0m
+[13.365s] [ 38%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/rto_msgs/srv/start_run_logging__type_support.cpp.o[0m
+[13.625s] [ 39%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/rto_msgs/srv/stop_run_logging__type_support.cpp.o[0m
+[13.821s] [ 40%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rto_msgs/srv/detail/reset_odometry__type_support.cpp.o[0m
+[13.867s] [ 42%] [32m[1mLinking CXX shared library librto_msgs__rosidl_typesupport_c.so[0m
+[14.065s] [ 42%] Built target rto_msgs__rosidl_typesupport_c
+[14.126s] [ 43%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[14.160s] [ 45%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rto_msgs/srv/start_run_logging__type_support.cpp.o[0m
+[14.677s] [ 46%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rto_msgs/msg/detail/dds_fastrtps/motor_feedback__type_support.cpp.o[0m
+[14.824s] [ 47%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rto_msgs/srv/detail/start_run_logging__type_support.cpp.o[0m
+[14.875s] [ 49%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rto_msgs/srv/stop_run_logging__type_support.cpp.o[0m
+[15.510s] [ 50%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rto_msgs/srv/detail/stop_run_logging__type_support.cpp.o[0m
+[15.549s] [ 52%] [32m[1mLinking CXX shared library librto_msgs__rosidl_typesupport_cpp.so[0m
+[15.991s] [ 52%] Built target rto_msgs__rosidl_typesupport_cpp
+[16.064s] [ 53%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rto_msgs/srv/detail/dds_fastrtps/reset_odometry__type_support.cpp.o[0m
+[16.071s] [ 54%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rto_msgs/srv/detail/dds_fastrtps/start_run_logging__type_support.cpp.o[0m
+[16.138s] [35m[1mScanning dependencies of target rto_msgs__rosidl_typesupport_introspection_c[0m
+[16.267s] [ 56%] [32mBuilding C object CMakeFiles/rto_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rto_msgs/msg/detail/motor_readings__type_support.c.o[0m
+[16.330s] [ 57%] [32m[1mLinking CXX shared library librto_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[16.584s] [ 59%] [32mBuilding C object CMakeFiles/rto_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rto_msgs/msg/detail/encoder_readings__type_support.c.o[0m
+[16.686s] [ 60%] [32mBuilding C object CMakeFiles/rto_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rto_msgs/msg/detail/motor_feedback__type_support.c.o[0m
+[16.717s] [ 60%] Built target rto_msgs__rosidl_typesupport_introspection_cpp
+[16.759s] [ 61%] [32mBuilding C object CMakeFiles/rto_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rto_msgs/srv/detail/reset_odometry__type_support.c.o[0m
+[17.008s] [ 63%] [32mBuilding C object CMakeFiles/rto_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rto_msgs/srv/detail/start_run_logging__type_support.c.o[0m
+[17.016s] [ 64%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rto_msgs/srv/detail/dds_fastrtps/stop_run_logging__type_support.cpp.o[0m
+[17.124s] [ 66%] [32mBuilding C object CMakeFiles/rto_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rto_msgs/srv/detail/stop_run_logging__type_support.c.o[0m
+[17.204s] [ 67%] [32m[1mLinking C shared library librto_msgs__rosidl_typesupport_introspection_c.so[0m
+[17.295s] [ 67%] Built target rto_msgs__rosidl_typesupport_introspection_c
+[17.947s] [ 69%] [32m[1mLinking CXX shared library librto_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[18.143s] [ 69%] Built target rto_msgs__rosidl_typesupport_fastrtps_cpp
+[18.169s] [ 70%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[19.091s] [35m[1mScanning dependencies of target rto_msgs__rosidl_typesupport_fastrtps_c[0m
+[19.136s] [ 71%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rto_msgs/msg/detail/encoder_readings__type_support_c.cpp.o[0m
+[19.144s] [ 73%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rto_msgs/msg/detail/motor_readings__type_support_c.cpp.o[0m
+[19.145s] [ 74%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rto_msgs/msg/detail/motor_feedback__type_support_c.cpp.o[0m
+[19.159s] [ 76%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rto_msgs/srv/detail/reset_odometry__type_support_c.cpp.o[0m
+[19.824s] [ 77%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rto_msgs/srv/detail/start_run_logging__type_support_c.cpp.o[0m
+[19.914s] [ 78%] [32mBuilding CXX object CMakeFiles/rto_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rto_msgs/srv/detail/stop_run_logging__type_support_c.cpp.o[0m
+[20.685s] [ 80%] [32m[1mLinking CXX shared library librto_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[20.901s] [ 80%] Built target rto_msgs__rosidl_typesupport_fastrtps_c
+[20.929s] [35m[1mScanning dependencies of target rto_msgs[0m
+[20.955s] [ 80%] Built target rto_msgs
+[20.977s] [35m[1mScanning dependencies of target rto_msgs__py[0m
+[21.008s] [ 81%] [34m[1mGenerating Python code for ROS interfaces[0m
+[22.855s] [ 81%] Built target rto_msgs__py
+[22.891s] [35m[1mScanning dependencies of target rto_msgs__python[0m
+[22.955s] [ 83%] [32mBuilding C object CMakeFiles/rto_msgs__python.dir/rosidl_generator_py/rto_msgs/srv/_reset_odometry_s.c.o[0m
+[22.956s] [ 84%] [32mBuilding C object CMakeFiles/rto_msgs__python.dir/rosidl_generator_py/rto_msgs/msg/_motor_readings_s.c.o[0m
+[22.961s] [ 85%] [32mBuilding C object CMakeFiles/rto_msgs__python.dir/rosidl_generator_py/rto_msgs/msg/_encoder_readings_s.c.o[0m
+[22.985s] [ 87%] [32mBuilding C object CMakeFiles/rto_msgs__python.dir/rosidl_generator_py/rto_msgs/msg/_motor_feedback_s.c.o[0m
+[23.190s] [ 88%] [32mBuilding C object CMakeFiles/rto_msgs__python.dir/rosidl_generator_py/rto_msgs/srv/_start_run_logging_s.c.o[0m
+[23.210s] [ 90%] [32mBuilding C object CMakeFiles/rto_msgs__python.dir/rosidl_generator_py/rto_msgs/srv/_stop_run_logging_s.c.o[0m
+[23.443s] [ 91%] [32m[1mLinking C shared library rosidl_generator_py/rto_msgs/librto_msgs__python.so[0m
+[23.548s] [ 91%] Built target rto_msgs__python
+[23.580s] [35m[1mScanning dependencies of target rto_msgs__rosidl_typesupport_introspection_c__pyext[0m
+[23.592s] [35m[1mScanning dependencies of target rto_msgs__rosidl_typesupport_fastrtps_c__pyext[0m
+[23.608s] [35m[1mScanning dependencies of target rto_msgs__rosidl_typesupport_c__pyext[0m
+[23.642s] [ 92%] [32mBuilding C object CMakeFiles/rto_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/rto_msgs/_rto_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[23.647s] [ 94%] [32mBuilding C object CMakeFiles/rto_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/rto_msgs/_rto_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[23.670s] [ 95%] [32mBuilding C object CMakeFiles/rto_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/rto_msgs/_rto_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[23.940s] [ 97%] [32m[1mLinking CXX shared library rosidl_generator_py/rto_msgs/rto_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so[0m
+[23.995s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/rto_msgs/rto_msgs_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so[0m
+[24.019s] [100%] [32m[1mLinking C shared library rosidl_generator_py/rto_msgs/rto_msgs_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so[0m
+[24.093s] [100%] Built target rto_msgs__rosidl_typesupport_fastrtps_c__pyext
+[24.116s] [100%] Built target rto_msgs__rosidl_typesupport_c__pyext
+[24.122s] [100%] Built target rto_msgs__rosidl_typesupport_introspection_c__pyext
+[24.144s] Invoked command in '/home/ld01/robotino_ws/build/rto_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ld01/robotino_ws/install/robotino_experiment_manager:/home/ld01/robotino_ws/install/robotino_data_logger:/home/ld01/robotino_ws/install/rto_bringup:/home/ld01/robotino_ws/install/imu_ros2_device:/home/ld01/ros2_ws/install/yahboomcar_description:/home/ld01/ros2_ws/install/pkg_topic:/home/ld01/ros2_ws/install/pkg_tf:/home/ld01/ros2_ws/install/pkg_service:/home/ld01/ros2_ws/install/pkg_param:/home/ld01/ros2_ws/install/pkg_action:/home/ld01/ros2_ws/install/pkg_helloworld_py:/home/ld01/ros2_ws/install/learning_time:/home/ld01/ros2_ws/install/learning_dds:/home/ld01/ros2_ws/install/learn_launch:/home/ld01/ros_imu_ws/install/imu_ros2_device:/home/ld01/yahboomcar_ws/install/pkg_topic:/home/ld01/yahboomcar_ws/install/pkg_tf:/home/ld01/yahboomcar_ws/install/pkg_service:/home/ld01/yahboomcar_ws/install/pkg_param:/home/ld01/yahboomcar_ws/install/pkg_action:/home/ld01/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake --build /home/ld01/robotino_ws/build/rto_msgs -- -j4 -l4
+[24.152s] Invoking command in '/home/ld01/robotino_ws/build/rto_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ld01/robotino_ws/install/robotino_experiment_manager:/home/ld01/robotino_ws/install/robotino_data_logger:/home/ld01/robotino_ws/install/rto_bringup:/home/ld01/robotino_ws/install/imu_ros2_device:/home/ld01/ros2_ws/install/yahboomcar_description:/home/ld01/ros2_ws/install/pkg_topic:/home/ld01/ros2_ws/install/pkg_tf:/home/ld01/ros2_ws/install/pkg_service:/home/ld01/ros2_ws/install/pkg_param:/home/ld01/ros2_ws/install/pkg_action:/home/ld01/ros2_ws/install/pkg_helloworld_py:/home/ld01/ros2_ws/install/learning_time:/home/ld01/ros2_ws/install/learning_dds:/home/ld01/ros2_ws/install/learn_launch:/home/ld01/ros_imu_ws/install/imu_ros2_device:/home/ld01/yahboomcar_ws/install/pkg_topic:/home/ld01/yahboomcar_ws/install/pkg_tf:/home/ld01/yahboomcar_ws/install/pkg_service:/home/ld01/yahboomcar_ws/install/pkg_param:/home/ld01/yahboomcar_ws/install/pkg_action:/home/ld01/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake --install /home/ld01/robotino_ws/build/rto_msgs
+[24.170s] -- Install configuration: ""
+[24.171s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/ament_index/resource_index/rosidl_interfaces/rto_msgs
+[24.172s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs
+[24.172s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv
+[24.172s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/start_run_logging.h
+[24.173s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail
+[24.175s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/start_run_logging__struct.h
+[24.177s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/reset_odometry__struct.h
+[24.177s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/stop_run_logging__functions.c
+[24.178s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/reset_odometry__functions.h
+[24.185s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/start_run_logging__functions.c
+[24.186s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/stop_run_logging__functions.h
+[24.187s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/start_run_logging__functions.h
+[24.188s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/reset_odometry__functions.c
+[24.188s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/reset_odometry__type_support.h
+[24.189s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/start_run_logging__type_support.h
+[24.189s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/stop_run_logging__struct.h
+[24.189s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/stop_run_logging__type_support.h
+[24.189s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/reset_odometry.h
+[24.190s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/stop_run_logging.h
+[24.190s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg
+[24.190s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/rosidl_generator_c__visibility_control.h
+[24.191s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/motor_readings.h
+[24.191s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/motor_feedback.h
+[24.191s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail
+[24.192s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/encoder_readings__type_support.h
+[24.192s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_readings__type_support.h
+[24.192s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/encoder_readings__functions.h
+[24.198s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_feedback__struct.h
+[24.203s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_readings__functions.h
+[24.203s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_feedback__functions.c
+[24.204s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/encoder_readings__functions.c
+[24.204s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_readings__struct.h
+[24.204s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_feedback__type_support.h
+[24.204s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/encoder_readings__struct.h
+[24.204s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_feedback__functions.h
+[24.205s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_readings__functions.c
+[24.205s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/encoder_readings.h
+[24.208s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/environment/library_path.sh
+[24.208s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/environment/library_path.dsv
+[24.209s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/librto_msgs__rosidl_generator_c.so
+[24.210s] -- Set runtime path of "/home/ld01/robotino_ws/install/rto_msgs/lib/librto_msgs__rosidl_generator_c.so" to ""
+[24.210s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs
+[24.210s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv
+[24.210s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail
+[24.211s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/stop_run_logging__rosidl_typesupport_fastrtps_c.h
+[24.211s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/reset_odometry__rosidl_typesupport_fastrtps_c.h
+[24.212s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/start_run_logging__rosidl_typesupport_fastrtps_c.h
+[24.212s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg
+[24.212s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail
+[24.212s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_readings__rosidl_typesupport_fastrtps_c.h
+[24.212s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_feedback__rosidl_typesupport_fastrtps_c.h
+[24.212s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/encoder_readings__rosidl_typesupport_fastrtps_c.h
+[24.212s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[24.213s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/librto_msgs__rosidl_typesupport_fastrtps_c.so
+[24.213s] -- Set runtime path of "/home/ld01/robotino_ws/install/rto_msgs/lib/librto_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[24.213s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs
+[24.213s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv
+[24.213s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail
+[24.213s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/reset_odometry__rosidl_typesupport_fastrtps_cpp.hpp
+[24.213s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/start_run_logging__rosidl_typesupport_fastrtps_cpp.hpp
+[24.213s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/stop_run_logging__rosidl_typesupport_fastrtps_cpp.hpp
+[24.213s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/dds_fastrtps
+[24.215s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg
+[24.215s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail
+[24.215s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_feedback__rosidl_typesupport_fastrtps_cpp.hpp
+[24.215s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/encoder_readings__rosidl_typesupport_fastrtps_cpp.hpp
+[24.216s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_readings__rosidl_typesupport_fastrtps_cpp.hpp
+[24.216s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/dds_fastrtps
+[24.216s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[24.216s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/librto_msgs__rosidl_typesupport_fastrtps_cpp.so
+[24.216s] -- Set runtime path of "/home/ld01/robotino_ws/install/rto_msgs/lib/librto_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[24.216s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs
+[24.216s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv
+[24.217s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail
+[24.217s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/start_run_logging__rosidl_typesupport_introspection_c.h
+[24.217s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/reset_odometry__rosidl_typesupport_introspection_c.h
+[24.217s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/reset_odometry__type_support.c
+[24.217s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/stop_run_logging__rosidl_typesupport_introspection_c.h
+[24.217s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/stop_run_logging__type_support.c
+[24.217s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/start_run_logging__type_support.c
+[24.217s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg
+[24.218s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail
+[24.221s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/encoder_readings__rosidl_typesupport_introspection_c.h
+[24.222s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_feedback__rosidl_typesupport_introspection_c.h
+[24.222s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_feedback__type_support.c
+[24.222s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_readings__rosidl_typesupport_introspection_c.h
+[24.223s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_readings__type_support.c
+[24.223s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/encoder_readings__type_support.c
+[24.223s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[24.223s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/librto_msgs__rosidl_typesupport_introspection_c.so
+[24.224s] -- Set runtime path of "/home/ld01/robotino_ws/install/rto_msgs/lib/librto_msgs__rosidl_typesupport_introspection_c.so" to ""
+[24.224s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/librto_msgs__rosidl_typesupport_c.so
+[24.224s] -- Set runtime path of "/home/ld01/robotino_ws/install/rto_msgs/lib/librto_msgs__rosidl_typesupport_c.so" to ""
+[24.224s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs
+[24.224s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv
+[24.224s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail
+[24.225s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/start_run_logging__traits.hpp
+[24.225s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/start_run_logging__struct.hpp
+[24.225s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/stop_run_logging__builder.hpp
+[24.225s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/reset_odometry__type_support.hpp
+[24.225s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/stop_run_logging__traits.hpp
+[24.225s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/stop_run_logging__type_support.hpp
+[24.226s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/reset_odometry__struct.hpp
+[24.226s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/start_run_logging__builder.hpp
+[24.226s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/stop_run_logging__struct.hpp
+[24.226s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/start_run_logging__type_support.hpp
+[24.226s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/reset_odometry__builder.hpp
+[24.226s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/reset_odometry__traits.hpp
+[24.232s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/stop_run_logging.hpp
+[24.232s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/start_run_logging.hpp
+[24.232s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/reset_odometry.hpp
+[24.232s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg
+[24.232s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/motor_readings.hpp
+[24.233s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/encoder_readings.hpp
+[24.233s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/motor_feedback.hpp
+[24.233s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail
+[24.233s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/encoder_readings__struct.hpp
+[24.235s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_readings__struct.hpp
+[24.235s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/encoder_readings__traits.hpp
+[24.235s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_feedback__traits.hpp
+[24.235s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_feedback__builder.hpp
+[24.236s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_readings__type_support.hpp
+[24.236s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/encoder_readings__builder.hpp
+[24.236s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_readings__traits.hpp
+[24.236s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_feedback__struct.hpp
+[24.236s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_readings__builder.hpp
+[24.236s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/encoder_readings__type_support.hpp
+[24.237s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_feedback__type_support.hpp
+[24.237s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[24.237s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs
+[24.238s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv
+[24.238s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail
+[24.238s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/start_run_logging__rosidl_typesupport_introspection_cpp.hpp
+[24.238s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/reset_odometry__rosidl_typesupport_introspection_cpp.hpp
+[24.238s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/reset_odometry__type_support.cpp
+[24.238s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/stop_run_logging__type_support.cpp
+[24.239s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/start_run_logging__type_support.cpp
+[24.239s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/srv/detail/stop_run_logging__rosidl_typesupport_introspection_cpp.hpp
+[24.239s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg
+[24.239s] -- Up-to-date: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail
+[24.239s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_feedback__rosidl_typesupport_introspection_cpp.hpp
+[24.240s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/encoder_readings__type_support.cpp
+[24.240s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_feedback__type_support.cpp
+[24.240s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_readings__rosidl_typesupport_introspection_cpp.hpp
+[24.240s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/encoder_readings__rosidl_typesupport_introspection_cpp.hpp
+[24.240s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/include/rto_msgs/msg/detail/motor_readings__type_support.cpp
+[24.240s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/librto_msgs__rosidl_typesupport_introspection_cpp.so
+[24.241s] -- Set runtime path of "/home/ld01/robotino_ws/install/rto_msgs/lib/librto_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[24.241s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/librto_msgs__rosidl_typesupport_cpp.so
+[24.241s] -- Set runtime path of "/home/ld01/robotino_ws/install/rto_msgs/lib/librto_msgs__rosidl_typesupport_cpp.so" to ""
+[24.241s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/environment/pythonpath.sh
+[24.241s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/environment/pythonpath.dsv
+[24.242s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/__init__.py
+[24.302s] Compiling '/home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/__init__.py'...
+[24.312s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/msg
+[24.313s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/msg/_motor_feedback.py
+[24.313s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/msg/__init__.py
+[24.314s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/msg/_motor_feedback_s.c
+[24.316s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/msg/_encoder_readings.py
+[24.317s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/msg/_motor_readings.py
+[24.317s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/msg/_encoder_readings_s.c
+[24.317s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/msg/_motor_readings_s.c
+[24.318s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/srv
+[24.318s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/srv/_reset_odometry.py
+[24.318s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/srv/_start_run_logging.py
+[24.318s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/srv/__init__.py
+[24.319s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/srv/_start_run_logging_s.c
+[24.320s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/srv/_stop_run_logging_s.c
+[24.321s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/srv/_stop_run_logging.py
+[24.321s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/srv/_reset_odometry_s.c
+[24.321s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/rto_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so
+[24.322s] -- Set runtime path of "/home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/rto_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so" to ""
+[24.322s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/rto_msgs_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so
+[24.322s] -- Set runtime path of "/home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/rto_msgs_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so" to ""
+[24.323s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/rto_msgs_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so
+[24.323s] -- Set runtime path of "/home/ld01/robotino_ws/install/rto_msgs/lib/python3.8/site-packages/rto_msgs/rto_msgs_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so" to ""
+[24.324s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/lib/librto_msgs__python.so
+[24.324s] -- Set runtime path of "/home/ld01/robotino_ws/install/rto_msgs/lib/librto_msgs__python.so" to ""
+[24.325s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/msg/MotorReadings.idl
+[24.327s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/msg/EncoderReadings.idl
+[24.327s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/msg/MotorFeedback.idl
+[24.328s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/srv/ResetOdometry.idl
+[24.328s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/srv/StartRunLogging.idl
+[24.329s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/srv/StopRunLogging.idl
+[24.329s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/msg/MotorReadings.msg
+[24.330s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/msg/EncoderReadings.msg
+[24.331s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/msg/MotorFeedback.msg
+[24.331s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/srv/ResetOdometry.srv
+[24.332s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/srv/ResetOdometry_Request.msg
+[24.332s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/srv/ResetOdometry_Response.msg
+[24.333s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/srv/StartRunLogging.srv
+[24.333s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/srv/StartRunLogging_Request.msg
+[24.334s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/srv/StartRunLogging_Response.msg
+[24.335s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/srv/StopRunLogging.srv
+[24.335s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/srv/StopRunLogging_Request.msg
+[24.336s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/srv/StopRunLogging_Response.msg
+[24.336s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/ament_index/resource_index/package_run_dependencies/rto_msgs
+[24.336s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/ament_index/resource_index/parent_prefix_path/rto_msgs
+[24.337s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/environment/ament_prefix_path.sh
+[24.337s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/environment/ament_prefix_path.dsv
+[24.338s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/environment/path.sh
+[24.339s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/environment/path.dsv
+[24.339s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/local_setup.bash
+[24.342s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/local_setup.sh
+[24.342s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/local_setup.zsh
+[24.343s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/local_setup.dsv
+[24.343s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/package.dsv
+[24.343s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/ament_index/resource_index/packages/rto_msgs
+[24.344s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/rto_msgs__rosidl_generator_cExport.cmake
+[24.344s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/rto_msgs__rosidl_generator_cExport-noconfig.cmake
+[24.344s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/rto_msgs__rosidl_typesupport_introspection_cExport.cmake
+[24.344s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/rto_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[24.344s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/rto_msgs__rosidl_typesupport_cExport.cmake
+[24.345s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/rto_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[24.345s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/rto_msgs__rosidl_generator_cppExport.cmake
+[24.345s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/rto_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[24.345s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/rto_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[24.345s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/rto_msgs__rosidl_typesupport_cppExport.cmake
+[24.345s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/rto_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[24.345s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/rosidl_cmake-extras.cmake
+[24.346s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[24.346s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[24.346s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[24.346s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[24.346s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[24.347s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[24.347s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/rto_msgsConfig.cmake
+[24.347s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/cmake/rto_msgsConfig-version.cmake
+[24.347s] -- Installing: /home/ld01/robotino_ws/install/rto_msgs/share/rto_msgs/package.xml
+[24.352s] Invoked command in '/home/ld01/robotino_ws/build/rto_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ld01/robotino_ws/install/robotino_experiment_manager:/home/ld01/robotino_ws/install/robotino_data_logger:/home/ld01/robotino_ws/install/rto_bringup:/home/ld01/robotino_ws/install/imu_ros2_device:/home/ld01/ros2_ws/install/yahboomcar_description:/home/ld01/ros2_ws/install/pkg_topic:/home/ld01/ros2_ws/install/pkg_tf:/home/ld01/ros2_ws/install/pkg_service:/home/ld01/ros2_ws/install/pkg_param:/home/ld01/ros2_ws/install/pkg_action:/home/ld01/ros2_ws/install/pkg_helloworld_py:/home/ld01/ros2_ws/install/learning_time:/home/ld01/ros2_ws/install/learning_dds:/home/ld01/ros2_ws/install/learn_launch:/home/ld01/ros_imu_ws/install/imu_ros2_device:/home/ld01/yahboomcar_ws/install/pkg_topic:/home/ld01/yahboomcar_ws/install/pkg_tf:/home/ld01/yahboomcar_ws/install/pkg_service:/home/ld01/yahboomcar_ws/install/pkg_param:/home/ld01/yahboomcar_ws/install/pkg_action:/home/ld01/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake --install /home/ld01/robotino_ws/build/rto_msgs

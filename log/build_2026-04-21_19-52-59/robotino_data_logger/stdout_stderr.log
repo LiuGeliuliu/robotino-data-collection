@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing robotino_data_logger.egg-info/PKG-INFO
+writing dependency_links to robotino_data_logger.egg-info/dependency_links.txt
+writing entry points to robotino_data_logger.egg-info/entry_points.txt
+writing requirements to robotino_data_logger.egg-info/requires.txt
+writing top-level names to robotino_data_logger.egg-info/top_level.txt
+reading manifest file 'robotino_data_logger.egg-info/SOURCES.txt'
+writing manifest file 'robotino_data_logger.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ld01/robotino_ws/install/robotino_data_logger/lib/python3.8/site-packages/robotino-data-logger.egg-link (link to .)
+Installing data_logger_node script to /home/ld01/robotino_ws/install/robotino_data_logger/lib/robotino_data_logger
+
+Installed /home/ld01/robotino_ws/build/robotino_data_logger
+running symlink_data

@@ -1,0 +1,21 @@
+[3.535s] Invoking command in '/home/ld01/robotino_ws/src/imu_ros2_device': PYTHONPATH=/home/ld01/robotino_ws/build/imu_ros2_device/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ld01/robotino_ws/install/imu_ros2_device/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/imu_ros2_device build --build-base /home/ld01/robotino_ws/build/imu_ros2_device/build install --record /home/ld01/robotino_ws/build/imu_ros2_device/install.log --single-version-externally-managed install_data
+[4.268s] running egg_info
+[4.271s] writing ../../build/imu_ros2_device/imu_ros2_device.egg-info/PKG-INFO
+[4.280s] writing dependency_links to ../../build/imu_ros2_device/imu_ros2_device.egg-info/dependency_links.txt
+[4.280s] writing entry points to ../../build/imu_ros2_device/imu_ros2_device.egg-info/entry_points.txt
+[4.280s] writing requirements to ../../build/imu_ros2_device/imu_ros2_device.egg-info/requires.txt
+[4.281s] writing top-level names to ../../build/imu_ros2_device/imu_ros2_device.egg-info/top_level.txt
+[4.347s] reading manifest file '../../build/imu_ros2_device/imu_ros2_device.egg-info/SOURCES.txt'
+[4.351s] writing manifest file '../../build/imu_ros2_device/imu_ros2_device.egg-info/SOURCES.txt'
+[4.354s] running build
+[4.354s] running build_py
+[4.359s] running install
+[4.367s] running install_lib
+[4.373s] running install_data
+[4.373s] running install_egg_info
+[4.382s] removing '/home/ld01/robotino_ws/install/imu_ros2_device/lib/python3.8/site-packages/imu_ros2_device-0.0.1-py3.8.egg-info' (and everything under it)
+[4.382s] Copying ../../build/imu_ros2_device/imu_ros2_device.egg-info to /home/ld01/robotino_ws/install/imu_ros2_device/lib/python3.8/site-packages/imu_ros2_device-0.0.1-py3.8.egg-info
+[4.386s] running install_scripts
+[4.452s] Installing ybimu_driver script to /home/ld01/robotino_ws/install/imu_ros2_device/lib/imu_ros2_device
+[4.453s] writing list of installed files to '/home/ld01/robotino_ws/build/imu_ros2_device/install.log'
+[4.523s] Invoked command in '/home/ld01/robotino_ws/src/imu_ros2_device' returned '0': PYTHONPATH=/home/ld01/robotino_ws/build/imu_ros2_device/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ld01/robotino_ws/install/imu_ros2_device/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/imu_ros2_device build --build-base /home/ld01/robotino_ws/build/imu_ros2_device/build install --record /home/ld01/robotino_ws/build/imu_ros2_device/install.log --single-version-externally-managed install_data

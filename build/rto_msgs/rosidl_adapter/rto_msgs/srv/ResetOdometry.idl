@@ -1,0 +1,27 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from rto_msgs/srv/ResetOdometry.srv
+// generated code does not contain a copyright notice
+
+
+module rto_msgs {
+  module srv {
+    struct ResetOdometry_Request {
+      @verbatim (language="comment", text=
+        " in meters")
+      float x;
+
+      @verbatim (language="comment", text=
+        " in meters")
+      float y;
+
+      @verbatim (language="comment", text=
+        " in radian")
+      float phi;
+    };
+    struct ResetOdometry_Response {
+      @verbatim (language="comment", text=
+        " true - values ​​were not set, false - values were not set within 500 ms")
+      boolean status;
+    };
+  };
+};

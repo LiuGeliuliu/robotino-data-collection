@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/robotino_data_logger/robotino_data_logger.egg-info/PKG-INFO
+writing dependency_links to ../../build/robotino_data_logger/robotino_data_logger.egg-info/dependency_links.txt
+writing entry points to ../../build/robotino_data_logger/robotino_data_logger.egg-info/entry_points.txt
+writing requirements to ../../build/robotino_data_logger/robotino_data_logger.egg-info/requires.txt
+writing top-level names to ../../build/robotino_data_logger/robotino_data_logger.egg-info/top_level.txt
+reading manifest file '../../build/robotino_data_logger/robotino_data_logger.egg-info/SOURCES.txt'
+writing manifest file '../../build/robotino_data_logger/robotino_data_logger.egg-info/SOURCES.txt'
+running build
+running build_py
+copying robotino_data_logger/data_logger_node.py -> /home/ld01/robotino_ws/build/robotino_data_logger/build/lib/robotino_data_logger
+running install
+running install_lib
+copying /home/ld01/robotino_ws/build/robotino_data_logger/build/lib/robotino_data_logger/data_logger_node.py -> /home/ld01/robotino_ws/install/robotino_data_logger/lib/python3.8/site-packages/robotino_data_logger
+byte-compiling /home/ld01/robotino_ws/install/robotino_data_logger/lib/python3.8/site-packages/robotino_data_logger/data_logger_node.py to data_logger_node.cpython-38.pyc
+running install_data
+copying config/logger_params.yaml -> /home/ld01/robotino_ws/install/robotino_data_logger/share/robotino_data_logger/config
+running install_egg_info
+removing '/home/ld01/robotino_ws/install/robotino_data_logger/lib/python3.8/site-packages/robotino_data_logger-0.0.1-py3.8.egg-info' (and everything under it)
+Copying ../../build/robotino_data_logger/robotino_data_logger.egg-info to /home/ld01/robotino_ws/install/robotino_data_logger/lib/python3.8/site-packages/robotino_data_logger-0.0.1-py3.8.egg-info
+running install_scripts
+Installing data_logger_node script to /home/ld01/robotino_ws/install/robotino_data_logger/lib/robotino_data_logger
+writing list of installed files to '/home/ld01/robotino_ws/build/robotino_data_logger/install.log'
